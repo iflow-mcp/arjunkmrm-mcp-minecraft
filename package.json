@@ -1,5 +1,5 @@
 {
-  "name": "mcp-minecraft",
+  "name": "@iflow-mcp/arjunkmrm-mcp-minecraft",
   "version": "1.0.34",
   "type": "module",
   "main": "index.js",
@@ -27,6 +27,6 @@
     "ts-node-dev": "^2.0.0"
   },
   "bin": {
-    "minecraft-mcp": "./dist/index.js"
+    "iflow-mcp_arjunkmrm-mcp-minecraft": "./dist/index.js"
   }
 }

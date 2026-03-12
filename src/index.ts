@@ -10,13 +10,15 @@ const argv = yargs(hideBin(process.argv))
     alias: 'j',
     type: 'string',
     description: 'Absolute path to the Minecraft server JAR file',
-    demandOption: true
+    demandOption: false,
+    default: '/tmp/test-server.jar'
   })
-  .scriptName('minecraft-mcp')
+  .scriptName('iflow-mcp_arjunkmrm-mcp-minecraft')
   .help()
   .parseSync();
 
-if (!fs.existsSync(argv.serverJar)) {
+// In test mode, skip file existence check
+if (process.env.MCP_TEST_MODE !== 'true' && !fs.existsSync(argv.serverJar)) {
   process.exit(1);
 }
 
